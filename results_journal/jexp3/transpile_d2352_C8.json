@@ -1,0 +1,64 @@
+{
+ "backend": "fake_torino",
+ "d": 2352,
+ "n_classes": 8,
+ "transpile": {
+  "variational": {
+   "logical_depth": 91,
+   "routed_depth": 193,
+   "routed_ops": {
+    "sx": 289,
+    "rz": 179,
+    "cz": 114,
+    "x": 1
+   },
+   "two_qubit": 114,
+   "swaps": 0,
+   "basis": [
+    "cz",
+    "id",
+    "rz",
+    "sx",
+    "x"
+   ]
+  },
+  "state_prep": {
+   "logical_depth": 1,
+   "routed_depth": 22466,
+   "routed_ops": {
+    "sx": 16900,
+    "rz": 10528,
+    "cz": 7631,
+    "x": 180
+   },
+   "two_qubit": 7631,
+   "swaps": 0,
+   "basis": [
+    "cz",
+    "id",
+    "rz",
+    "sx",
+    "x"
+   ]
+  },
+  "full": {
+   "logical_depth": 92,
+   "routed_depth": 22224,
+   "routed_ops": {
+    "sx": 18153,
+    "rz": 10360,
+    "cz": 8341,
+    "x": 169
+   },
+   "two_qubit": 8341,
+   "swaps": 0,
+   "basis": [
+    "cz",
+    "id",
+    "rz",
+    "sx",
+    "x"
+   ]
+  }
+ }
+}

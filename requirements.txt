@@ -1,0 +1,11 @@
+pennylane==0.45.1
+numpy>=1.24
+scipy>=1.11
+scikit-learn>=1.3
+matplotlib>=3.7
+medmnist>=3.0
+torch>=2.0            # CPU build is enough (CNN baseline)
+qiskit>=2.0           # device study only (journal_experiments/jexp3, jexp8)
+qiskit-aer>=0.17
+qiskit-ibm-runtime>=0.40
+pennylane-qiskit>=0.42

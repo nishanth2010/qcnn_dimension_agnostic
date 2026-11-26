@@ -1,0 +1,106 @@
+{
+ "noise": [
+  {
+   "seed": 0,
+   "noise_p": 0.0,
+   "eval_time_s": 26.1,
+   "threshold": 0.5,
+   "auc": 0.8573717948717947,
+   "accuracy": 0.668,
+   "precision_macro": 0.7737590799031477,
+   "recall_macro": 0.5616816693944353,
+   "f1_macro": 0.5098733938019652,
+   "recall_normal": 0.13297872340425532,
+   "recall_pneumonia": 0.9903846153846154
+  },
+  {
+   "seed": 1,
+   "noise_p": 0.0,
+   "eval_time_s": 22.7,
+   "threshold": 0.5,
+   "auc": 0.873942989634479,
+   "accuracy": 0.704,
+   "precision_macro": 0.7771134363062614,
+   "recall_macro": 0.6137820512820513,
+   "f1_macro": 0.5965895462177544,
+   "recall_normal": 0.25,
+   "recall_pneumonia": 0.9775641025641025
+  },
+  {
+   "seed": 2,
+   "noise_p": 0.0,
+   "eval_time_s": 22.4,
+   "threshold": 0.5,
+   "auc": 0.89259410801964,
+   "accuracy": 0.744,
+   "precision_macro": 0.7970238095238096,
+   "recall_macro": 0.6701445717403164,
+   "f1_macro": 0.6737623358616752,
+   "recall_normal": 0.3723404255319149,
+   "recall_pneumonia": 0.967948717948718
+  },
+  {
+   "seed": 3,
+   "noise_p": 0.0,
+   "eval_time_s": 23.8,
+   "threshold": 0.5,
+   "auc": 0.8563659301691218,
+   "accuracy": 0.704,
+   "precision_macro": 0.7651739740989234,
+   "recall_macro": 0.6158960720130933,
+   "f1_macro": 0.6010437557956482,
+   "recall_normal": 0.26063829787234044,
+   "recall_pneumonia": 0.9711538461538461
+  },
+  {
+   "seed": 4,
+   "noise_p": 0.0,
+   "eval_time_s": 23.2,
+   "threshold": 0.5,
+   "auc": 0.8948615657392254,
+   "accuracy": 0.81,
+   "precision_macro": 0.817543195360609,
+   "recall_macro": 0.771651663938898,
+   "f1_macro": 0.7841605663626738,
+   "recall_normal": 0.6170212765957447,
+   "recall_pneumonia": 0.9262820512820513
+  }
+ ],
+ "transpile": {
+  "opt1": {
+   "depth": 266,
+   "ops": {
+    "sx": 202,
+    "rz": 160,
+    "cz": 95,
+    "x": 6
+   },
+   "two_qubit": 95
+  },
+  "opt3": {
+   "depth": 166,
+   "ops": {
+    "sx": 154,
+    "rz": 113,
+    "cz": 62,
+    "x": 1
+   },
+   "two_qubit": 62
+  },
+  "logical": {
+   "depth": 55,
+   "ops": {
+    "ry": 42,
+    "rz": 39,
+    "cx": 15,
+    "cz": 12,
+    "x": 10,
+    "crz": 5,
+    "crx": 5,
+    "h": 2,
+    "z": 1,
+    "s": 1
+   }
+  }
+ }
+}
